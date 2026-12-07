@@ -70,8 +70,8 @@ pip uninstall jupyter_secrets_manager
 
 Note: You will need NodeJS to build the extension package.
 
-The `jlpm` command is JupyterLab's pinned version of
-[yarn](https://yarnpkg.com/) that is installed with JupyterLab. You may use
+The `jlpm` command is a pinned version of
+[yarn](https://yarnpkg.com/) that is installed with `jupyter-builder` (and JupyterLab). You may use
 `yarn` or `npm` in lieu of `jlpm` below.
 
 ```bash
@@ -80,7 +80,7 @@ The `jlpm` command is JupyterLab's pinned version of
 # Install package in development mode
 pip install -e "."
 # Link your development version of the extension with JupyterLab
-jupyter labextension develop . --overwrite
+jupyter builder develop . --overwrite
 # Rebuild extension Typescript source after making changes
 jlpm build
 ```
@@ -108,7 +108,7 @@ jupyter lab build --minimize=False
 pip uninstall jupyter_secrets_manager
 ```
 
-In development mode, you will also need to remove the symlink created by `jupyter labextension develop`
+In development mode, you will also need to remove the symlink created by `jupyter builder develop`
 command. To find its location, you can run `jupyter labextension list` to figure out where the `labextensions`
 folder is located. Then you can remove the symlink named `jupyter-secrets-manager` within that folder.
 
