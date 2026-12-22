@@ -75,6 +75,8 @@ The `jlpm` command is a pinned version of
 `yarn` or `npm` in lieu of `jlpm` below.
 
 ```bash
+# Install jupyterlab
+pip install jupyterlab
 # Clone the repo to your local environment
 # Change directory to the jupyter_secrets_manager directory
 # Install package in development mode
