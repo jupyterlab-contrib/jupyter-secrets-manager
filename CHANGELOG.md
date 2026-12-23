@@ -2,6 +2,54 @@
 
 <!-- <START NEW CHANGELOG ENTRY> -->
 
+## 0.6.0
+
+([Full Changelog](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/compare/v0.5.1...d47552f189456cfdf87ba4a1c180c2c4109f9ba9))
+
+### Maintenance and upkeep improvements
+
+- Use jupyter-builder, drop python 3.10 and add 3.15 [#71](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/71) ([@brichet](https://github.com/brichet))
+- Update python and actions [#66](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/66) ([@brichet](https://github.com/brichet))
+
+### Other merged PRs
+
+- Bump postcss-selector-parser from 6.1.5 to 6.1.6 [#73](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/73) ([@brichet](https://github.com/brichet))
+- Bump http-cache-semantics from 4.1.1 to 4.3.0 [#72](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/72) ([@brichet](https://github.com/brichet))
+- Bump ws from 8.21.0 to 8.23.1 [#70](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/70) ([@brichet](https://github.com/brichet))
+- Bump cross-spawn from 7.0.6 to 7.1.2 [#69](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/69) ([@brichet](https://github.com/brichet))
+- Bump terser from 5.39.0 to 5.51.4 [#68](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/68) ([@brichet](https://github.com/brichet))
+- Bump brace-expansion from 1.1.16 to 1.1.21 [#67](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/67) ([@brichet](https://github.com/brichet))
+- Bump postcss-selector-parser from 6.1.4 to 6.1.5 [#65](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/65) ([@brichet](https://github.com/brichet))
+- Bump fast-uri from 3.1.7 to 3.1.9 [#64](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/64) ([@brichet](https://github.com/brichet))
+- Bump source-map-js from 1.2.1 to 1.2.2 [#63](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/63) ([@brichet](https://github.com/brichet))
+- Bump shell-quote from 1.10.0 to 1.12.0 [#61](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/61) ([@brichet](https://github.com/brichet))
+- Bump js-yaml from 3.15.1 to 3.15.2 [#60](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/60) ([@brichet](https://github.com/brichet))
+- Bump browserslist from 4.28.1 to 4.28.8 [#59](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/59) ([@brichet](https://github.com/brichet))
+- Bump fast-uri from 3.1.5 to 3.1.7 [#58](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/58) ([@brichet](https://github.com/brichet))
+- Bump postcss-selector-parser from 6.1.2 to 6.1.4 [#57](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/57) ([@brichet](https://github.com/brichet))
+- Bump nanoid from 3.3.16 to 3.3.18 [#54](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/54) ([@brichet](https://github.com/brichet))
+- Bump js-yaml from 3.14.2 to 3.15.1 [#53](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/53) ([@brichet](https://github.com/brichet))
+- Bump fast-uri from 3.1.2 to 3.1.5 [#52](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/52) ([@brichet](https://github.com/brichet))
+- Bump postcss from 8.5.14 to 8.5.25 [#51](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/51) ([@brichet](https://github.com/brichet))
+- Bump brace-expansion from 1.1.11 to 1.1.16 [#50](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/50) ([@brichet](https://github.com/brichet))
+- Bump tar from 7.5.16 to 7.5.22 [#49](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/49) ([@brichet](https://github.com/brichet))
+- Bump shell-quote from 1.8.4 to 1.10.0 [#48](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/48) ([@brichet](https://github.com/brichet))
+- Bump @babel/core from 7.26.9 to 7.29.7 [#45](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/45) ([@brichet](https://github.com/brichet))
+- Bump tar from 7.5.11 to 7.5.16 [#44](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/44) ([@brichet](https://github.com/brichet))
+- Bump form-data from 4.0.4 to 4.0.6 [#43](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/43) ([@brichet](https://github.com/brichet))
+- Bump shell-quote from 1.8.2 to 1.8.4 [#42](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/pull/42) ([@brichet](https://github.com/brichet))
+
+### Contributors to this release
+
+The following people contributed discussions, new ideas, code and documentation contributions, and review.
+See [our definition of contributors](https://github-activity.readthedocs.io/en/latest/use/#how-does-this-tool-define-contributions-in-the-reports).
+
+([GitHub contributors page for this release](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/graphs/contributors?from=2026-05-25&to=2026-12-23&type=c))
+
+@brichet ([activity](https://github.com/search?q=repo%3Ajupyterlab-contrib%2Fjupyter-secrets-manager+involves%3Abrichet+updated%3A2026-05-25..2026-12-23&type=Issues))
+
+<!-- <END NEW CHANGELOG ENTRY> -->
+
 ## 0.5.1
 
 ([Full Changelog](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/compare/v0.5.0...42319a85acf1a6e5c7243f64d2e21a4b27d18b6f))
@@ -34,8 +82,6 @@ See [our definition of contributors](https://github-activity.readthedocs.io/en/l
 ([GitHub contributors page for this release](https://github.com/jupyterlab-contrib/jupyter-secrets-manager/graphs/contributors?from=2026-02-12&to=2026-05-25&type=c))
 
 @brichet ([activity](https://github.com/search?q=repo%3Ajupyterlab-contrib%2Fjupyter-secrets-manager+involves%3Abrichet+updated%3A2026-02-12..2026-05-25&type=Issues))
-
-<!-- <END NEW CHANGELOG ENTRY> -->
 
 ## 0.5.0
 
